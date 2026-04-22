@@ -1,0 +1,40 @@
+---
+title: "Machine Learning Audio Plugins Built with JUCE"
+description: "Neural network audio plugins with JUCE — ddsp-vst, Scyclone timbre transfer, KlonCentaur RTNeural pedal, RAVE VST, micro-tcn compression, and infermux LLMs."
+---
+
+Machine learning and neural audio processing have become a significant niche in the JUCE community. Google Magenta's ddsp-vst enables real-time DDSP neural synthesis, Scyclone transfers timbres between instruments using the RAVE model, and KlonCentaur achieves convincing analog guitar pedal emulation through RTNeural. On the more experimental end, infermux brings local LLM inference directly into your DAW as a plugin. These projects demonstrate how JUCE's real-time audio processing capabilities pair well with modern ML inference runtimes.
+
+<CardGroup cols={2}>
+  <Card title="ddsp-vst" icon="brain" href="https://github.com/magenta/ddsp-vst">
+    Realtime DDSP Neural Synthesizer and Effect from Google Magenta — tone-transfer and neural synthesis in a plugin. 813 stars.
+  </Card>
+  <Card title="Scyclone" icon="brain" href="https://github.com/Torsion-Audio/Scyclone">
+    Real-time Neural Timbre Transfer plugin based on the RAVE model — transform your instrument's timbre. 437 stars.
+  </Card>
+  <Card title="KlonCentaur" icon="brain" href="https://github.com/jatinchowdhury18/KlonCentaur">
+    Analog guitar pedal emulation using the RTNeural real-time framework — faithful Klon Centaur clone. 367 stars.
+  </Card>
+  <Card title="rave_vst" icon="brain" href="https://github.com/acids-ircam/rave_vst">
+    Realtime Audio Variational autoEncoder (RAVE) packaged as a VST — neural audio synthesis from IRCAM. 193 stars.
+  </Card>
+  <Card title="micro-tcn" icon="brain" href="https://github.com/csteinmetz1/micro-tcn">
+    Efficient real-time modeling of analog dynamic range compression using temporal convolutional networks. 170 stars.
+  </Card>
+</CardGroup>
+
+<Note>
+  If you want to build your own ML plugin, the [nn-inference-template](/development/templates) provides a ready-made starting point that supports TensorFlow Lite, LibTorch, and ONNX Runtime.
+</Note>
+
+## All Machine Learning entries
+
+| Project | Description | License | Stars |
+| --- | --- | --- | --- |
+| [ddsp-vst](https://github.com/magenta/ddsp-vst) | Realtime DDSP Neural Synthesizer and Effect | Apache-2.0 | ⭐ 813 |
+| [Scyclone](https://github.com/Torsion-Audio/Scyclone) | Real-time Neural Timbre Transfer plugin based on RAVE | other | ⭐ 437 |
+| [KlonCentaur](https://github.com/jatinchowdhury18/KlonCentaur) | Analog guitar pedal emulation using the RTNeural real time framework | BSD-3-Clause | ⭐ 367 |
+| [rave_vst](https://github.com/acids-ircam/rave_vst) | Realtime Audio Variational autoEncoder (RAVE) packaged as a vst | other | ⭐ 193 |
+| [micro-tcn](https://github.com/csteinmetz1/micro-tcn) | Efficient real-time modeling of analog dynamic range compression | Apache-2.0 | ⭐ 170 |
+| [infermux](https://github.com/greynewell/infermux) | Local LLMs in your DAW in VST, AU, AAX with llama.cpp | MIT | ⭐ 90 |
+| [TensorFlowVST](https://github.com/Cyril-Meyer/TensorFlowVST) | Example of using a TensorFlow Keras model in a VST | — | ⭐ 18 |

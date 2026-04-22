@@ -1,0 +1,34 @@
+---
+title: "JUCE Hardware Integration and MIDI Controller Projects"
+description: "Open source JUCE projects for hardware integration — Ableton Push 2 display, serial port access, Austrian Audio mic plugins, and hardware MIDI synth editors."
+---
+
+JUCE's cross-platform I/O capabilities extend naturally to physical hardware. Ableton's push2-display-with-juce demonstrates how to drive the Push 2 display directly from C++. juce_serialport opens up USB and hardware serial communication, while Austrian Audio's polar pattern and Ambisonics plugins are built around their own dual-diaphragm microphones. For MIDI hardware editing, Sysex77 and BCR2000_Master show how to build purpose-built librarians and editors for specific synths and controllers.
+
+<CardGroup cols={2}>
+  <Card title="push2-display-with-juce" icon="microchip" href="https://github.com/Ableton/push2-display-with-juce">
+    Ableton's archived example for driving the Push 2 display from C++ — a reference for custom hardware display integration. ⭐ 151
+  </Card>
+  <Card title="juce_serialport" icon="microchip" href="https://github.com/cpr2323/juce_serialport">
+    Access hardware serial ports and USB virtual serial ports from JUCE — enables Arduino and custom hardware communication. ⭐ 48
+  </Card>
+  <Card title="PolarDesigner" icon="microchip" href="https://github.com/AustrianAudioGmbH/PolarDesigner">
+    Control the polar pattern of Austrian Audio OC818 and other dual-diaphragm microphones in real time. ⭐ 37
+  </Card>
+  <Card title="Sysex77" icon="microchip" href="https://github.com/nseaSeb/Sysex77">
+    MIDI editor for the Yamaha Sy77/TG77/Sy99 FM synthesizers — full patch editor with sysex communication. ⭐ 22
+  </Card>
+</CardGroup>
+
+## All Hardware entries
+
+| Project | Description | License | Stars |
+| --- | --- | --- | --- |
+| [push2-display-with-juce](https://github.com/Ableton/push2-display-with-juce) | Ableton Push 2 display example (archived repo) | MIT | ⭐ 151 |
+| [juce_serialport](https://github.com/cpr2323/juce_serialport) | Access hardware serial ports or USB virtual serial ports | — | ⭐ 48 |
+| [PolarDesigner](https://github.com/AustrianAudioGmbH/PolarDesigner) | Control the polar pattern of your OC818 or other dual-diaphragm mic | GPL-3.0 | ⭐ 37 |
+| [Sysex77](https://github.com/nseaSeb/Sysex77) | MIDI editor for the Yamaha Sy77/TG77/Sy99 FM Synth | — | ⭐ 22 |
+| [BCR2000_Master](https://github.com/christofmuc/BCR2000_Master) | Small program for working with the Behringer BCR2000 MIDI controller and its BCL language | AGPL-3.0 | ⭐ 16 |
+| [AmbiCreator](https://github.com/AustrianAudioGmbH/AmbiCreator) | Record first-order Ambisonics using two OC818 microphones | — | ⭐ 15 |
+| [meeblip-controller](https://github.com/rclement/meeblip-controller) | MIDI controller for the Meeblip Anode synth | GPL-3.0 | ⭐ 11 |
+| [StereoCreator](https://github.com/AustrianAudioGmbH/StereoCreator) | Create different stereo set-ups with one or two OC818 microphones | GPL-3.0 | ⭐ 6 |

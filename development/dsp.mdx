@@ -1,0 +1,56 @@
+---
+title: "JUCE DSP Libraries and Signal Processing Tools"
+description: "Open source DSP libraries for JUCE developers — Faust integration, signalsmith-stretch polyphonic pitch/time, Surge filters, waveshapers, and more algorithms."
+---
+
+DSP libraries provide reusable signal processing building blocks — from complete language runtimes like Faust to focused single-purpose utilities like pitch detectors, FFT processors, vocoders, and filter collections. These libraries are designed to be embedded into JUCE projects, giving you tested and optimised algorithms without writing them from scratch.
+
+<CardGroup cols={2}>
+  <Card title="faust" icon="wave-sine" href="https://github.com/grame-cncm/faust">
+    JUCE standalone app and plugin exporter for the Faust DSP programming language. Compile Faust code directly into JUCE applications. ⭐ 3022
+  </Card>
+  <Card title="Audio-Effects" icon="wave-sine" href="https://github.com/juandagilc/Audio-Effects">
+    Collection of audio effects examples from a published book — a well-structured reference for common DSP patterns. ⭐ 870
+  </Card>
+  <Card title="signalsmith-stretch" icon="wave-sine" href="https://github.com/Signalsmith-Audio/signalsmith-stretch">
+    Polyphonic pitch and time-stretching algorithm with high quality output, suitable for real-time use. ⭐ 468
+  </Card>
+  <Card title="dsp" icon="wave-sine" href="https://github.com/Signalsmith-Audio/dsp">
+    Signalsmith's library of DSP utilities and classes, covering FFT, filtering, and more. ⭐ 259
+  </Card>
+</CardGroup>
+
+## All DSP entries
+
+| Project | Description | License | Stars |
+| --- | --- | --- | --- |
+| [faust](https://github.com/grame-cncm/faust) | JUCE standalone app and plugin exporter for Faust DSP library | other | ⭐ 3022 |
+| [Audio-Effects](https://github.com/juandagilc/Audio-Effects) | Collection of Audio Effects examples from a book | — | ⭐ 870 |
+| [signalsmith-stretch](https://github.com/Signalsmith-Audio/signalsmith-stretch) | Polyphonic pitch/time algorithm | MIT | ⭐ 468 |
+| [dsp](https://github.com/Signalsmith-Audio/dsp) | Signalsmith's library of DSP utilities and classes | MIT | ⭐ 259 |
+| [formula](https://github.com/soundspear/formula) | Plugin for developing and testing DSP code in real time using C | BSL-1.0 | ⭐ 234 |
+| [pitch_detector](https://github.com/adamski/pitch_detector) | Pitch estimation based on YIN | — | ⭐ 149 |
+| [pMix2](https://github.com/olilarkin/pMix2) | pMix — a preset interpolator, plug-in chainer and Faust IDE written with JUCE | — | ⭐ 99 |
+| [juce_faustllvm](https://github.com/olilarkin/juce_faustllvm) | JUCE Module for embedding the libfaust JIT compiler | — | ⭐ 39 |
+| [sst-filters](https://github.com/surge-synthesizer/sst-filters) | Surge filters as a separate library | GPL-3.0 | ⭐ 31 |
+| [juce-MultiStepEnvelopeGenerator](https://github.com/getdunne/juce-MultiStepEnvelopeGenerator) | Multi Step Envelope Generator | MIT | ⭐ 30 |
+| [mammut](https://github.com/kmatheussen/mammut) | Sound transformation using one single gigantic analysis (no windows) | — | ⭐ 29 |
+| [sst-waveshapers](https://github.com/surge-synthesizer/sst-waveshapers) | Surge waveshapers as a separate library | GPL-3.0 | ⭐ 28 |
+| [ape](https://github.com/jthorborg/ape) | Plugin that allows programming C++ DSP code in real time | — | ⭐ 25 |
+| [SimpleVocoder](https://github.com/Stenzel/SimpleVocoder) | Leaky autocorrelation vocoder | — | ⭐ 25 |
+| [OverlappingFFTProcessor](https://github.com/DanielRudrich/OverlappingFFTProcessor) | Class for buffering samples for FFT processing | AGPL-3.0 | ⭐ 16 |
+| [ob_HIIR](https://github.com/AndrewJJ/ob_HIIR) | JUCE module wrapper for Laurent DeSoras' upsampling and downsampling library | LGPL-2.1 | ⭐ 15 |
+| [OomphSC](https://github.com/DanielRudrich/OomphSC) | Audio plug-in which figures out the Oomph of a signal and sends it via OSC | GPL-3.0 | ⭐ 7 |
+| [JUCE_SoundTouch](https://github.com/eyalamirmusic/JUCE_SoundTouch) | Wrapper around the SoundTouch tempo/pitch library | LGPL-2.1 | ⭐ 7 |
+
+## Music notation and theory
+
+Libraries for music notation rendering, score editing, and music theory computation in JUCE.
+
+| Project | Description | License | Stars |
+| --- | --- | --- | --- |
+| [guidolib](https://github.com/grame-cncm/guidolib) | Music notation format, score rendering engine and various music score utilities | MPL-2.0 | ⭐ 176 |
+| [belle](https://github.com/andigamesandmusic/belle) | Music notation rendering library. Outputs to PDF, JUCE, Core Graphics, MIDI, etc. | — | ⭐ 96 |
+| [jackel](https://github.com/nberr/jackel) | Negative harmony application | other | ⭐ 19 |
+| [foleys_musicology](https://github.com/ffAudio/foleys_musicology) | Music theory and score editing/rendering | — | ⭐ 11 |
+| [Bach](https://github.com/bliston/Bach) | A music theory library JUCE module | MIT | ⭐ 9 |

@@ -1,0 +1,36 @@
+---
+title: "JUCE Developer Tools, Debuggers, and Validators"
+description: "Essential JUCE developer tools — pluginval for validation, melatonin_inspector component debugger, FRUT for CMake, formula live-coding, and DSP testbench."
+---
+
+Developer tooling for JUCE covers plugin validation, component inspection, CMake integration, live DSP coding environments, and debugging aids. These tools help you catch problems early, inspect running state, and iterate faster — from validating your plugin against the spec before shipping to inspecting component bounds in a running GUI as you would in browser DevTools.
+
+<CardGroup cols={2}>
+  <Card title="pluginval" icon="wrench" href="https://github.com/Tracktion/pluginval">
+    Cross-platform plugin testing and validation tool from Tracktion. Run it against your plugin binaries in CI to catch spec violations before users do. ⭐ 527
+  </Card>
+  <Card title="FRUT" icon="wrench" href="https://github.com/McMartin/FRUT">
+    The original CMake integration for JUCE (pre JUCE 6). A reference for understanding how older JUCE projects are structured with CMake. ⭐ 458
+  </Card>
+  <Card title="melatonin_inspector" icon="wrench" href="https://github.com/sudara/melatonin_inspector">
+    Inspect your JUCE component tree like browser DevTools — see bounds, highlight components, and debug layout issues at runtime. ⭐ 262
+  </Card>
+  <Card title="formula" icon="wrench" href="https://github.com/soundspear/formula">
+    VST and AU plugin for live-coding and testing DSP effects directly inside your DAW without recompiling. ⭐ 234
+  </Card>
+  <Card title="juce-toys" icon="wrench" href="https://github.com/jcredland/juce-toys">
+    LLDB helpers, component debuggers, buffer inspectors, and ValueTree debuggers for deep runtime inspection. ⭐ 134
+  </Card>
+</CardGroup>
+
+## All entries
+
+| Project | Description | License | Stars |
+| --- | --- | --- | --- |
+| [pluginval](https://github.com/Tracktion/pluginval) | Cross-platform plugin testing and validation | GPL-3.0 | ⭐ 527 |
+| [FRUT](https://github.com/McMartin/FRUT) | The OG way to setup CMake with JUCE (pre JUCE 6) | GPL-3.0 | ⭐ 458 |
+| [melatonin_inspector](https://github.com/sudara/melatonin_inspector) | Inspect your JUCE components ala Web Inspector | MIT | ⭐ 262 |
+| [formula](https://github.com/soundspear/formula) | VST and AU plugin to live code and test effects inside your DAW | BSL-1.0 | ⭐ 234 |
+| [juce-toys](https://github.com/jcredland/juce-toys) | LLDB helpers. Component, buffer and value tree debuggers and more | MIT | ⭐ 134 |
+| [melatonin_audio_sparklines](https://github.com/sudara/melatonin_audio_sparklines) | Display audio as ASCII waveforms on the console and in your tests | MIT | ⭐ 102 |
+| [DSP-Testbench](https://github.com/AndrewJJ/DSP-Testbench) | Test your DSP with signal sources, routing, analysis and monitoring | MIT | ⭐ 82 |

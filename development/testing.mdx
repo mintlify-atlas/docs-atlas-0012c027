@@ -1,0 +1,33 @@
+---
+title: "Testing Frameworks and Helpers for JUCE Plugins"
+description: "Open source testing tools for JUCE plugins — end-to-end functional testing via juce-end-to-end, Catch2 audio block matchers, and straw automation framework."
+---
+
+Testing audio plugins presents unique challenges: you need to exercise real-time audio processing code, verify parameter behaviour, and validate the user-facing UI — all in an environment where standard test runners have limited visibility into plugin state. The libraries here address each of these concerns with different approaches, from JavaScript-driven end-to-end tests to Catch2 matchers for audio buffers.
+
+When choosing a testing approach, consider what JUCE already provides versus what these libraries add. JUCE ships a built-in `UnitTest` and `UnitTestRunner` class that integrates with the JUCE application lifecycle — useful for quick standalone tests. For more expressive assertions, better test organisation, and community-standard BDD syntax, [Catch2](https://github.com/catchorg/Catch2) is the most popular external option in the JUCE community and is what **pamplejuce** includes by default. GoogleTest is also viable and is used by **audio-plugin-template**.
+
+<CardGroup cols={2}>
+  <Card title="juce-end-to-end" icon="flask" href="https://github.com/FocusriteGroup/juce-end-to-end">
+    End-to-end functional testing framework from Focusrite, driven via JavaScript. Tests your plugin as a running process. ⭐ 95
+  </Card>
+  <Card title="TestsTalk" icon="flask" href="https://github.com/Sinecure-Audio/TestsTalk">
+    Catch2 examples from an ADC 2020 conference talk — a practical introduction to Catch2 in JUCE projects. ⭐ 22
+  </Card>
+  <Card title="melatonin_parameters" icon="flask" href="https://github.com/sudara/melatonin_parameters">
+    Log parameter conversion and formatting with example tests — useful reference for testing JUCE parameter behaviour. ⭐ 16
+  </Card>
+  <Card title="melatonin_test_helpers" icon="flask" href="https://github.com/sudara/melatonin_test_helpers">
+    Catch2 matchers for JUCE's `AudioBlock` — write readable assertions against audio buffer content. ⭐ 15
+  </Card>
+</CardGroup>
+
+## All entries
+
+| Project | Description | License | Stars |
+| --- | --- | --- | --- |
+| [juce-end-to-end](https://github.com/FocusriteGroup/juce-end-to-end) | End to end functional testing via js | Apache-2.0 | ⭐ 95 |
+| [TestsTalk](https://github.com/Sinecure-Audio/TestsTalk) | Catch2 Examples from ADC 2020 talk | — | ⭐ 22 |
+| [melatonin_parameters](https://github.com/sudara/melatonin_parameters) | Log parameter conversion and formatting example with tests | MIT | ⭐ 16 |
+| [melatonin_test_helpers](https://github.com/sudara/melatonin_test_helpers) | Catch2 matchers for JUCE's `AudioBlock` | MIT | ⭐ 15 |
+| [straw](https://github.com/kunitoki/straw) | Straw is a JUCE automation framework for integration testing | other | ⭐ 5 |

@@ -1,0 +1,19 @@
+---
+title: "Notable JUCE Forks with Extended Features"
+description: "Maintained JUCE forks extending the framework — yup (modern GPU rendering), JUCE_ARA for Audio Random Access, soundradix AAX AudioSuite fork, and Emscripten."
+---
+
+A JUCE fork is a divergent copy of the JUCE source tree that adds features or changes licensing terms that have not been merged into the official repository. Unlike a JUCE module — which you add alongside JUCE — a fork replaces JUCE itself, meaning you build against the fork instead of the upstream release. This is a meaningful commitment: you take on the responsibility of rebasing onto new JUCE versions yourself. The forks listed here are maintained and each adds something genuinely distinct: yup brings a liberally licensed standalone framework with modern GPU rendering, JUCE_ARA adds the Audio Random Access protocol for deep DAW timeline integration, and juce_emscripten compiles JUCE apps to WebAssembly for the browser.
+
+<Note>
+  Using a fork means tracking JUCE upstream changes yourself. For most feature additions, a standard JUCE module is a lower-maintenance alternative — check the [modules](/development/modules) and [integrations](/ecosystem/integrations) pages before committing to a fork.
+</Note>
+
+## All Forks entries
+
+| Project | Description | License | Stars |
+| --- | --- | --- | --- |
+| [yup](https://github.com/kunitoki/yup) | Liberally licensed standalone framework with modern rendering forked from JUCE7 | other | ⭐ 137 |
+| [JUCE_ARA](https://github.com/Celemony/JUCE_ARA) | JUCE fork that provides Audio Random Access (ARA) support | other | ⭐ 46 |
+| [JUCE (soundradix)](https://github.com/soundradix/JUCE) | Fork with AAX AudioSuite support and other features and fixes | other | ⭐ 23 |
+| [juce_emscripten](https://github.com/Casperaki/juce_emscripten) | Port of JUCE for the browser via Emscripten (maintained) | other | ⭐ 9 |

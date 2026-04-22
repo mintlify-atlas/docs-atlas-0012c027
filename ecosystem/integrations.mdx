@@ -1,0 +1,51 @@
+---
+title: "JUCE Integrations with Other Languages and Formats"
+description: "Bridge JUCE with Python, Lua, Flutter, LV2, CLAP format support, Ableton Link, TouchDesigner, and React web UIs — a catalog of cross-platform JUCE integrations."
+---
+
+JUCE's C++ core can be connected to a surprising variety of languages, formats, and environments. The clap-juce-extensions project adds CLAP plugin format support, popsicle exposes JUCE's API to Python, and JucyFluttering enables Flutter frontends on iOS and Android. More specialized integrations include Ableton Link tempo synchronization, TouchDesigner audio pipelines, LV2 plugin hosting, and web-based UIs built with React — showing how JUCE can serve as the audio backbone in architectures far beyond traditional desktop plugins.
+
+<CardGroup cols={2}>
+  <Card title="MIDI2LR" icon="plug" href="https://github.com/rsjaffe/MIDI2LR">
+    Remotely control Adobe Lightroom via MIDI — maps any MIDI controller to Lightroom's develop panel. 761 stars.
+  </Card>
+  <Card title="popsicle" icon="plug" href="https://github.com/kunitoki/popsicle">
+    Bridge JUCE to Python — exposes JUCE's full API with Pythonic bindings for scripting and automation. 204 stars.
+  </Card>
+  <Card title="clap-juce-extensions" icon="plug" href="https://github.com/free-audio/clap-juce-extensions">
+    CLAP plugin format support for JUCE projects — add CLAP targets alongside VST3 and AU. 198 stars.
+  </Card>
+  <Card title="JucyFluttering" icon="plug" href="https://github.com/audiooffler/JucyFluttering">
+    Flutter for iOS and Android frontend with a JUCE audio backend — cross-platform mobile audio apps. 122 stars.
+  </Card>
+</CardGroup>
+
+## All Integrations entries
+
+| Project | Description | License | Stars |
+| --- | --- | --- | --- |
+| [MIDI2LR](https://github.com/rsjaffe/MIDI2LR) | An application and plugin to remotely control Lightroom via MIDI | GPL-3.0 | ⭐ 761 |
+| [popsicle](https://github.com/kunitoki/popsicle) | Bridging JUCE to python | other | ⭐ 204 |
+| [clap-juce-extensions](https://github.com/free-audio/clap-juce-extensions) | CLAP plugin support | MIT | ⭐ 198 |
+| [luce](https://github.com/peersuasive/luce) | LUA GUI module (unmaintained) | — | ⭐ 129 |
+| [JucyFluttering](https://github.com/audiooffler/JucyFluttering) | Flutter for iOS and Android frontend | GPL-3.0 | ⭐ 122 |
+| [osmid](https://github.com/llloret/osmid) | MIDI to/from OSC conversion used by Sonic Pi | other | ⭐ 74 |
+| [AbletonLink_JuceSampler](https://github.com/ianacaburian/AbletonLink_JuceSampler) | Tutorial on tempo synchronization with Ableton Link | — | ⭐ 73 |
+| [tomduncalf_juce_web_ui](https://github.com/tomduncalf/tomduncalf_juce_web_ui) | WIP: Helper classes for integrating a web-based UI with JUCE | MIT | ⭐ 65 |
+| [WebUISynth](https://github.com/tomduncalf/WebUISynth) | Example of WIP: A simple JUCE synth with a web (React/Typescript) UI | MIT | ⭐ 46 |
+| [TD-JUCE](https://github.com/DBraun/TD-JUCE) | TD-JUCE: JUCE audio and VSTs in TouchDesigner | other | ⭐ 41 |
+| [freesound-juce](https://github.com/MTG/freesound-juce) | Freesound.org API implementation | MIT | ⭐ 35 |
+| [qt_with_juce_example](https://github.com/nikeocom/qt_with_juce_example) | Example project using Qt and JUCE together | — | ⭐ 21 |
+| [juce_meets_link](https://github.com/COx2/juce_meets_link) | An integration example of Ableton Link with JUCE | GPL-3.0 | ⭐ 20 |
+| [aap-juce](https://github.com/atsushieno/aap-juce) | Android Audio Plugin (AAP) support with lots of plugin ports | AGPL-3.0 | ⭐ 20 |
+| [FreesoundSimpleSampler](https://github.com/ffont/FreesoundSimpleSampler) | Sampler plugin which demonstrates the Freesound-JUCE API client | GPL-3.0 | ⭐ 12 |
+| [juce_meets_DaisySP](https://github.com/COx2/juce_meets_DaisySP) | Example of integration of DaisySP and JUCE | MIT | ⭐ 11 |
+| [jlv2](https://github.com/lvtk/jlv2) | LV2 plugin hosting | other | ⭐ 11 |
+
+## MIR (Music Information Retrieval)
+
+Music Information Retrieval projects use JUCE as a platform for beat tracking, tempo analysis, and other signal-level music understanding tasks.
+
+| Project | Description | License | Stars |
+| --- | --- | --- | --- |
+| [JUCE_Tempometer](https://github.com/MartinTownley/JUCE_Tempometer) | Beat tracking JUCE example based on BTrack | — | ⭐ 23 |

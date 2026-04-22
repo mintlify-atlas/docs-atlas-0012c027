@@ -1,0 +1,50 @@
+---
+title: "How to submit your JUCE project to Awesome JUCE"
+description: "Add your open source JUCE project to the directory: edit sites.txt, open a pull request on GitHub, and your project will appear with live GitHub stats nightly."
+---
+
+Awesome JUCE lists open source projects built with JUCE. If you have a plugin, library, template, tool, or any other open source JUCE project, you can add it by opening a pull request to the repository on GitHub.
+
+## How to submit your project
+
+<Steps>
+  <Step title="Fork the repository">
+    Go to [github.com/sudara/awesome-juce](https://github.com/sudara/awesome-juce) and fork the repository to your GitHub account.
+  </Step>
+  <Step title="Edit sites.txt">
+    Open `sites.txt` in your fork. **Do not edit `README.md`** — it is auto-generated each night from `sites.txt` and your changes will be overwritten.
+  </Step>
+  <Step title="Add your entry">
+    Find the correct category heading in `sites.txt` and add a new line with your full GitHub URL followed by a short description. The format is:
+
+    ```text
+    https://github.com/yourname/yourrepo A short, sweet description with no trailing period
+    ```
+
+    For example:
+
+    ```text
+    https://github.com/sudara/melatonin_blur Fast cross-platform CPU blurs and drop/inner shadows for JUCE
+    ```
+  </Step>
+  <Step title="Open a pull request">
+    Commit your change and open a pull request against the `main` branch of `sudara/awesome-juce`.
+  </Step>
+</Steps>
+
+## Format requirements
+
+To get your pull request merged quickly, make sure your entry follows these rules:
+
+- **Full URL, no trailing slash** — use `https://github.com/yourname/yourrepo`, not `https://github.com/yourname/yourrepo/`
+- **Short description** — keep it concise and to the point
+- **No period at the end** of the description
+- **No extra blank lines** around your entry
+
+<Note>
+  Only GitHub repositories show star counts and license information in the directory. GitLab and other hosts are welcome, but their stats won't appear in the listing.
+</Note>
+
+## What gets listed
+
+The directory focuses on open source JUCE projects of any kind — plugins, instruments, effects, modules, libraries, templates, DSP utilities, debugging tools, frameworks, hosts, and integrations. If it's open source and uses JUCE, it belongs here.

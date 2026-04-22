@@ -1,0 +1,66 @@
+{
+  "projectType": "general",
+  "projectName": "Awesome JUCE",
+  "projectDescription": "A curated, community-maintained directory of open source JUCE libraries, plugins, templates, and tools for audio software developers.",
+  "theme": "palm",
+  "primaryColor": "#5d358d",
+  "lightColor": "#b591d1",
+  "darkColor": "#ceb3db",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Overview",
+        "pages": ["introduction", "contributing"]
+      },
+      {
+        "group": "Plugins",
+        "pages": [
+          "plugins/instruments",
+          "plugins/samplers",
+          "plugins/effects",
+          "plugins/midi",
+          "plugins/metering",
+          "plugins/microtuning"
+        ]
+      },
+      {
+        "group": "Development",
+        "pages": [
+          "development/modules",
+          "development/templates",
+          "development/dsp",
+          "development/ui",
+          "development/tooling",
+          "development/testing",
+          "development/frameworks"
+        ]
+      },
+      {
+        "group": "Ecosystem",
+        "pages": [
+          "ecosystem/hosts-daws",
+          "ecosystem/integrations",
+          "ecosystem/machine-learning",
+          "ecosystem/networking",
+          "ecosystem/hardware",
+          "ecosystem/educational",
+          "ecosystem/forks"
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "293+ curated open source JUCE projects organized by category",
+    "Nightly updated GitHub stats including stars, license, and last commit date",
+    "Coverage of instruments, effects, samplers, MIDI tools, DSP libraries, and frameworks",
+    "Templates and tooling for getting started with JUCE plugin development",
+    "Machine learning, OpenGL, networking, and hardware integration projects",
+    "Community-driven via GitHub pull requests to sites.txt"
+  ],
+  "publicApiSurface": [
+    "sites.txt — source of truth for all listed repositories",
+    "update_readme.rb — Ruby script that generates README.md from sites.txt via GitHub API",
+    "README.md — auto-generated markdown table with stars, licenses, and recency indicators",
+    "pull_request_template.md — contribution guidelines for adding new projects"
+  ]
+}
